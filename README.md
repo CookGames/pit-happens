@@ -3,7 +3,7 @@
 Brawler medieval para 8 guerreros sobre una isla flotante que se desmorona.
 Elige uno de 4 héroes, rompe el suelo con tu habilidad y tira a todos al vacío.
 
-**Jugar:** https://apuestasjoseenci-png.github.io/pit-happens/
+**Jugar:** https://cookgames.github.io/pit-happens/
 
 - **Solo:** tú contra 7 bots.
 - **Online:** partida pública con quien esté conectado (los bots llenan los huecos a los 30 s),
