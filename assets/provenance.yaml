@@ -9,27 +9,348 @@
 #   date: 2026-01-31
 #   ships: true               # false for a file only the build uses
 #   placeholder: true         # until it is replaced; leave the line out otherwise
-- path: icon-512.png
+- path: assets/pwa/icon-512.png
   origin: code
-  tool: "copied from mi-juego assets/pwa (drawn on a canvas by script)"
+  tool: "drawn on a canvas by a one-off Playwright script (the manifest written by hand)"
   model: "claude-opus-5-5"
   date: 2026-11-19
   ships: true
-- path: icon-192.png
+- path: assets/pwa/icon-192.png
   origin: code
-  tool: "copied from mi-juego assets/pwa (drawn on a canvas by script)"
+  tool: "drawn on a canvas by a one-off Playwright script (the manifest written by hand)"
   model: "claude-opus-5-5"
   date: 2026-11-19
   ships: true
-- path: apple-touch-icon.png
+- path: assets/pwa/apple-touch-icon.png
   origin: code
-  tool: "copied from mi-juego assets/pwa (drawn on a canvas by script)"
+  tool: "drawn on a canvas by a one-off Playwright script (the manifest written by hand)"
   model: "claude-opus-5-5"
   date: 2026-11-19
   ships: true
-- path: manifest.webmanifest
+- path: assets/pwa/manifest.webmanifest
   origin: code
-  tool: "copied from mi-juego assets/pwa (drawn on a canvas by script)"
+  tool: "drawn on a canvas by a one-off Playwright script (the manifest written by hand)"
   model: "claude-opus-5-5"
   date: 2026-11-19
+  ships: true
+- path: assets/pbr/grass_detail.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs (the colour map as a detail map: each channel brought to an average of one half)"
+  source: {vendor: "Poly Haven", product: "leafy_grass", url: "https://polyhaven.com/a/leafy_grass"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/grass_normal.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "leafy_grass", url: "https://polyhaven.com/a/leafy_grass"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/grass_rough.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "leafy_grass", url: "https://polyhaven.com/a/leafy_grass"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/sand_detail.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs (the colour map as a detail map: each channel brought to an average of one half)"
+  source: {vendor: "Poly Haven", product: "sand_01", url: "https://polyhaven.com/a/sand_01"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/sand_normal.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "sand_01", url: "https://polyhaven.com/a/sand_01"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/sand_rough.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "sand_01", url: "https://polyhaven.com/a/sand_01"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/snow_detail.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs (the colour map as a detail map: each channel brought to an average of one half)"
+  source: {vendor: "Poly Haven", product: "snow_02", url: "https://polyhaven.com/a/snow_02"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/snow_normal.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "snow_02", url: "https://polyhaven.com/a/snow_02"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/snow_rough.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "snow_02", url: "https://polyhaven.com/a/snow_02"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/path_detail.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs (the colour map as a detail map: each channel brought to an average of one half)"
+  source: {vendor: "Poly Haven", product: "forrest_ground_01", url: "https://polyhaven.com/a/forrest_ground_01"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/path_normal.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "forrest_ground_01", url: "https://polyhaven.com/a/forrest_ground_01"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/path_rough.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "forrest_ground_01", url: "https://polyhaven.com/a/forrest_ground_01"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/soil_detail.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs (the colour map as a detail map: each channel brought to an average of one half)"
+  source: {vendor: "Poly Haven", product: "rocks_ground_02", url: "https://polyhaven.com/a/rocks_ground_02"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/soil_normal.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "rocks_ground_02", url: "https://polyhaven.com/a/rocks_ground_02"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/soil_rough.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "rocks_ground_02", url: "https://polyhaven.com/a/rocks_ground_02"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/rock_detail.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs (the colour map as a detail map: each channel brought to an average of one half)"
+  source: {vendor: "Poly Haven", product: "rock_face_03", url: "https://polyhaven.com/a/rock_face_03"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/rock_normal.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "rock_face_03", url: "https://polyhaven.com/a/rock_face_03"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/rock_rough.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "rock_face_03", url: "https://polyhaven.com/a/rock_face_03"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/wall_detail.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs (the colour map as a detail map: each channel brought to an average of one half)"
+  source: {vendor: "Poly Haven", product: "stone_brick_wall_001", url: "https://polyhaven.com/a/stone_brick_wall_001"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/wall_normal.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "stone_brick_wall_001", url: "https://polyhaven.com/a/stone_brick_wall_001"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/wall_rough.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "stone_brick_wall_001", url: "https://polyhaven.com/a/stone_brick_wall_001"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/planks_detail.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs (the colour map as a detail map: each channel brought to an average of one half)"
+  source: {vendor: "Poly Haven", product: "weathered_brown_planks", url: "https://polyhaven.com/a/weathered_brown_planks"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/planks_normal.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "weathered_brown_planks", url: "https://polyhaven.com/a/weathered_brown_planks"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/planks_rough.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "weathered_brown_planks", url: "https://polyhaven.com/a/weathered_brown_planks"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/bark_detail.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs (the colour map as a detail map: each channel brought to an average of one half)"
+  source: {vendor: "Poly Haven", product: "bark_brown_02", url: "https://polyhaven.com/a/bark_brown_02"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/bark_normal.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "bark_brown_02", url: "https://polyhaven.com/a/bark_brown_02"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/bark_rough.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "bark_brown_02", url: "https://polyhaven.com/a/bark_brown_02"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/moss_detail.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs (the colour map as a detail map: each channel brought to an average of one half)"
+  source: {vendor: "Poly Haven", product: "mossy_rock", url: "https://polyhaven.com/a/mossy_rock"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/moss_normal.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "mossy_rock", url: "https://polyhaven.com/a/mossy_rock"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/moss_rough.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "mossy_rock", url: "https://polyhaven.com/a/mossy_rock"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/metal_detail.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs (the colour map as a detail map: each channel brought to an average of one half)"
+  source: {vendor: "Poly Haven", product: "metal_plate", url: "https://polyhaven.com/a/metal_plate"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/metal_normal.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "metal_plate", url: "https://polyhaven.com/a/metal_plate"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/metal_rough.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "metal_plate", url: "https://polyhaven.com/a/metal_plate"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/cloth_detail.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs (the colour map as a detail map: each channel brought to an average of one half)"
+  source: {vendor: "Poly Haven", product: "rough_linen", url: "https://polyhaven.com/a/rough_linen"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/cloth_normal.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "rough_linen", url: "https://polyhaven.com/a/rough_linen"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/cloth_rough.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "rough_linen", url: "https://polyhaven.com/a/rough_linen"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/leather_detail.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs (the colour map as a detail map: each channel brought to an average of one half)"
+  source: {vendor: "Poly Haven", product: "brown_leather", url: "https://polyhaven.com/a/brown_leather"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/leather_normal.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "brown_leather", url: "https://polyhaven.com/a/brown_leather"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/leather_rough.webp
+  origin: cc0
+  tool: "downloaded as a 1K JPG, made smaller WebP by tools/pbr-textures.mjs"
+  source: {vendor: "Poly Haven", product: "brown_leather", url: "https://polyhaven.com/a/brown_leather"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/pbr/env.png
+  origin: code
+  tool: "tools/pbr-env.mjs: three.js RoomEnvironment blurred by PMREMGenerator (src/dev/env-bake.ts), saved once as a PNG"
+  model: "claude-opus-5-5"
+  date: 2026-12-31
+  ships: true
+- path: assets/models/heroes/knight.glb
+  origin: cc0
+  tool: "tools/heroes-kaykit.mjs: from Knight.glb of the pack, unused pieces and animations taken out, meshopt-compressed"
+  source: {vendor: "Kay Lousberg (KayKit)", product: "KayKit Character Pack: Adventurers 1.0", url: "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/models/heroes/barbarian.glb
+  origin: cc0
+  tool: "tools/heroes-kaykit.mjs: from Barbarian.glb of the pack, unused pieces and animations taken out, meshopt-compressed"
+  source: {vendor: "Kay Lousberg (KayKit)", product: "KayKit Character Pack: Adventurers 1.0", url: "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/models/heroes/mage.glb
+  origin: cc0
+  tool: "tools/heroes-kaykit.mjs: from Mage.glb of the pack, unused pieces and animations taken out, meshopt-compressed"
+  source: {vendor: "Kay Lousberg (KayKit)", product: "KayKit Character Pack: Adventurers 1.0", url: "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/models/heroes/rogue.glb
+  origin: cc0
+  tool: "tools/heroes-kaykit.mjs: from Rogue.glb of the pack, unused pieces and animations taken out, meshopt-compressed"
+  source: {vendor: "Kay Lousberg (KayKit)", product: "KayKit Character Pack: Adventurers 1.0", url: "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/models/heroes/rogue_hooded.glb
+  origin: cc0
+  tool: "tools/heroes-kaykit.mjs: from Rogue_Hooded.glb of the pack, unused pieces and animations taken out, meshopt-compressed"
+  source: {vendor: "Kay Lousberg (KayKit)", product: "KayKit Character Pack: Adventurers 1.0", url: "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
+  ships: true
+- path: assets/models/heroes/animations.glb
+  origin: cc0
+  tool: "tools/heroes-kaykit.mjs: from Knight.glb (18 of its 76 animations) of the pack, unused pieces and animations taken out, meshopt-compressed"
+  source: {vendor: "Kay Lousberg (KayKit)", product: "KayKit Character Pack: Adventurers 1.0", url: "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0"}
+  licence: {id: CC0-1.0}
+  date: 2026-12-31
   ships: true
